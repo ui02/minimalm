@@ -1,16 +1,11 @@
 main:
-  - title: "Posts"
-    url: /posts/
-  - title: "Tags"
-    url: /tags/
+  - title: "Diary"
+    url: /diary/ 
+  - title: "Murmur"
+    url: /murmur/
   - title: "About"
     url: /about/
     
-  - title: "diary"
-    url: /diary/ 
-  - title: "murmur"
-    url: /murmur/
-
 #  - title: "gallery"
 #   url: /
 #  - title: "game"
@@ -35,11 +30,11 @@ diary:
   - title: Tags
     children:
       - title: "Daily life"
-        url: /tags/#daily-life
+        url: /tags/daily-life
       - title: "SHINee"
-        url: /tags/#shinee
+        url: /tags/shinee
       - title: "Travelog"
-        url: /tags/#travelog
+        url: /tags/travelog
 
 
 murs:
