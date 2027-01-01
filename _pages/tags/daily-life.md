@@ -1,5 +1,5 @@
 ---
-title: "Travel"
+title: "Daily life"
 permalink: /tags/daily-life/
 layout: single
 author_profile: false
@@ -9,4 +9,4 @@ sidebar:
     nav: "diary"
 ---
 
-{% raw %}{% include tag-archive.html tag="Daily life" %}{% endraw %}
+{% include tag-archive.html tag="Daily life" %}
