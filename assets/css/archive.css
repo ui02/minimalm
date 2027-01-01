@@ -1,14 +1,3 @@
----
----
-/*
-   基本カラー
-   #FFFFFF : ホワイト（背景）
-   #231f20 : ダークグレー（文字・サイトタイトル）
-   #054dcb : ビビッドブルー（文字・アクセント）
-   #fcfbf1 : クリームイエロー（補助背景）
-   #554b42 : くすみブラウン（ボーダー）
-*/
-
 /* =================================
    年別アーカイブカード
    ================================= */
@@ -75,7 +64,7 @@
 
 .archive-card__content h2 {
   margin: 0.4rem 0 0;
-  font-family: "Pecita", "M PLUS Rounded 1c", "Caveat", "Gaegu display", sans-serif;
+  font-family: "M PLUS Rounded 1c", "Caveat", "Gaegu display", sans-serif;
   font-size: 1.2rem;
   font-weight: 400;
   border: none;
