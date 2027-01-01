@@ -1,0 +1,46 @@
+/* =================================
+   01. フォント
+   ================================= */
+
+/* サイト全体 */
+body {
+  font-family: "Zen Maru Gothic", sans-serif;
+}
+
+/* 記事本文：スマホ・通常 */
+.page__content,
+.archive-timeline__item {
+  font-size: 14px;
+}
+
+/* 記事本文：PC */
+@media (min-width: 768px) {
+  .page__content,
+  .archive-timeline__item {
+    font-size: 16px;
+  }
+}
+
+/* 記事タイトル・見出し */
+.page__title,
+.home-post-title,
+.archive__item-title,
+.taxonomy__index,
+.archive__subtitle {
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-weight: 400;
+}
+
+/* 画像キャプション */
+.page__content figure figcaption {
+  font-family: "Zen Maru Gothic", sans-serif;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-weight: normal;
+}
+
+.author__name p-name {
+  font-family: "Zen Maru Gothic", sans-serif;
+}

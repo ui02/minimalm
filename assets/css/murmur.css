@@ -15,7 +15,7 @@
 /* ページ説明文 */
 .murmur-page .murmur-intro {
   text-align: left;
-  margin-bottom: 0em;
+  margin-bottom: 1em;
 }
 
 .murmur-page .page__content e-content p {
@@ -112,10 +112,6 @@
   font-size: 15px;
   line-height: 1.8;
   margin: 5px 5px !important;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-
 }
 
 /* ========================================
