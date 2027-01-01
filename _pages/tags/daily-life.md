@@ -1,6 +1,6 @@
 ---
 title: "Travel"
-permalink: /archive/daily-life/
+permalink: /tags/daily-life/
 layout: single
 author_profile: false
 classes: wide
