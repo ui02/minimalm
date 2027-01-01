@@ -9,4 +9,4 @@ sidebar:
     nav: "diary"
 ---
 
-{% raw %}{% include tag-list.html tag="daily-life" %}{% endraw %}
+{% raw %}{% include tag-archive.html tag="daily-life" %}{% endraw %}
