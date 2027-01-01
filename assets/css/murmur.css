@@ -1,0 +1,268 @@
+/*
+   基本カラー
+   #FFFFFF : ホワイト（背景）
+   #231f20 : ダークグレー（文字・サイトタイトル）
+   #054dcb : ビビッドブルー（文字・アクセント）
+   #fcfbf1 : クリームイエロー（補助背景）
+   #554b42 : くすみブラウン（ボーダー）
+*/
+
+
+/* ========================================
+   タイムライン表示
+======================================== */
+
+/* Murmur全体の横幅 */
+.murmur-page {
+  width: 70%;
+  margin: 0 auto;
+}
+
+/* ページ説明文 */
+.murmur-page .murmur-intro {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.murmur-page .page__inner-wrap {
+  width: 70%;
+}
+
+.murmur-page .page__content e-content p {
+  text-align: center !important;
+}
+
+.murmur-page .archive-timeline {
+  position: relative;
+  margin: 2rem 0;
+  padding-left: 1.6rem;
+}
+
+.murmur-page .archive-timeline__item {
+  position: relative;
+  padding: 0 0 1rem 1rem;
+  border-left: 2px solid #054dcb;
+}
+
+.murmur-page .archive-timeline__item:last-child {
+  border-left-color: transparent;
+  padding-bottom: 0.5rem;
+}
+
+.murmur-page .archive-timeline__item::before {
+  content: "\f099";
+  font-family: "Font Awesome 5 Brands";
+  font-weight: 400;
+  position: absolute;
+  left: -7px;
+  top: 0.25rem;
+  font-size: 17px;
+  color: #054dcb;
+  background: none;
+  border: none;
+  box-shadow: none;
+}
+
+.murmur-page .archive-timeline__date {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 93px;
+  box-sizing: border-box;
+  text-align: center;
+  text-decoration: none; 
+  margin-bottom: 0px;
+  padding: 0px 1px 0px 1px;
+  background: #054dcb;
+  color: #fcfbf1;
+  font-family: "Pecita", "Zen Maru Gothic", sans-serif;
+  font-size: 13px;
+  letter-spacing: 3.3px;
+  line-height: 1.5;
+  transition: none;
+
+.archive-timeline__date a,
+.archive-timeline__date a:visited,
+.archive-timeline__date a:hover,
+.archive-timeline__date a:active {
+  color: #fcfbf1 !important;
+}
+}
+
+/* 日付リンク：通常時 */
+.murmur-page .archive-timeline__date a {
+  color: #fcfbf1 !important;
+  text-decoration: none !important;
+  transition: none !important;
+}
+
+/* 日付リンク：ホバー時 */
+.murmur-page .archive-timeline__date a:hover {
+  background-color: transparent !important;
+  opacity: 0.6;
+  text-decoration: underline !important;
+  text-decoration-color: #fcfbf1 !important;
+  transition: none !important;
+}
+
+.murmur-page .archive-timeline__title {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.murmur-page .archive-timeline__body {
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.murmur-page .archive-timeline__body p {
+  margin: 0 0 0.8rem;
+}
+
+.murmur-page .archive-timeline__content p {
+  color: #054dcb;
+  display: inline-block;
+  width: fit-content;
+  max-width: 100%;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 5px 5px !important;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  background-image:
+    linear-gradient(
+      to bottom,
+      transparent 10%,
+      #fcfbf1 10%,
+      #fcfbf1 90%,
+      transparent 90%
+    );
+}
+
+/* ========================================
+   Murmur 画像ギャラリー
+======================================== */
+
+.murmur-page .murmur-gallery {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 5px;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 4px;
+}
+
+/* 画像共通 */
+.murmur-page .murmur-gallery img {
+  display: block;
+  flex: 0 0 180px;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: none;
+  border-radius: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+/* スマホ表示 */
+@media (max-width: 600px) {
+ .murmur-page .murmur-gallery {
+    gap: 8px;
+  }
+
+ .murmur-page .murmur-gallery img {
+    flex-basis: 140px;
+    width: 140px;
+    height: 140px;
+  }
+}
+
+/* ========================================
+   Murmur 年別カード
+======================================== */
+
+.murmur-page .murmur-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.murmur-page .murmur-card {
+  display: block;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid #231f20;
+  border-radius: 7px;
+  background: #fff;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.murmur-page .murmur-card:hover {
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.murmur-page .murmur-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: 0;
+}
+
+.murmur-page .murmur-card span {
+  display: block;
+  min-height: 5rem;
+  padding: 0.8rem 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+
+/* ========================================
+   スマホ表示
+======================================== */
+
+@media (max-width: 600px) {
+
+ .murmur-page {
+   width: 95%;
+  }
+
+ .murmur-page .archive-timeline {
+    padding-left: 0.5rem;
+  }
+
+.murmur-page .archive-timeline__item {
+    padding-left: 1.1rem;
+  }
+
+.murmur-page .murmur-gallery {
+    gap: 6px;
+  }
+
+.murmur-page .murmur-gallery img {
+    flex-basis: 140px;
+    width: 140px;
+    height: 140px;
+  }
+
+ .murmur-page .murmur-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+.murmur-page .murmur-card span {
+    min-height: auto;
+    padding: 0.7rem;
+  }
+}
