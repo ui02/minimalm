@@ -1,6 +1,7 @@
 ---
 title: "Mr. Freak’s Lab : Sweet Escape"
-excerpt: "2024-07-30"
+excerpt: "2024-07-30: KEY 体験型展示会「Mr. Freak’s Lab : Sweet Escape」＠原宿ADORO
+date: 2024-07-30
 lastmod: 2026-11-28
 categories:
   - Stanlog

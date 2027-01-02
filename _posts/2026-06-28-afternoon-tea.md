@@ -20,7 +20,7 @@ header:
 私たちも次回はやりたいねってことで。  
 
 {% include image-gallery.html
-  folder="/2026-06-28-afternoon-tea"
+  folder="posts/2026-06-28-afternoon-tea"
   layout=""
   images="IMG_20260620_140928.jpg"
   width="50%"
@@ -35,7 +35,7 @@ header:
 2時間あっという間だった。。。また行きたいな～  
 
 {% include image-gallery.html
-  folder="/2026-06-28-afternoon-tea"
+  folder="posts/2026-06-28-afternoon-tea"
   layout=""
   images="IMG_20260620_140934.jpg"
 %}

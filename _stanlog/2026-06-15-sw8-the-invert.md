@@ -1,5 +1,6 @@
 ---
 title: "SW8: The Trilogy I - THE INVERT"
+excerpt: "2026-06-15: The Trilogy I - 2026 SHINee WORLD VIII : [THE INVERT] ＠ベルーナドーム"
 date: 2026-06-15
 lastmod: 2026-11-18
 categories:
@@ -20,7 +21,7 @@ header:
 最後の方の動画だけ見てもらえばOKです！！！  
 
 {% include image-gallery.html
-  folder="/2026-06-15-sw8-the-invert"
+  folder="stanlog/2026-06-15-sw8-the-invert"
   layout=""
   width=""
   images="IMG_20260605_135327.jpg"
@@ -41,7 +42,7 @@ header:
 会場限定ガチャだけ回したんだけど、なかなかの神引き…！ボンボンシールが想像以上に可愛くてビックリした！！（このあとチェミノの缶バッジはボクシリのチャームに交換していただき、無事コンプ）  
 
 {% include image-gallery.html
-  folder="/2026-06-15-sw8-the-invert"
+  folder="stanlog/2026-06-15-sw8-the-invert"
   layout="masonry"
   width=""
   images="Screenshot.jpg,IMG_20260605_122246.jpg,IMG_20260605_122327.jpg,IMG_20260605_122344.jpg"
@@ -50,7 +51,7 @@ header:
 グッズ購入後はレストランでご飯食べた！ちゃんと美味しくてコーヒーたっぷりなのうれしかった！何よりも、ずっとSHINeeのMV流れてて最高の空間だった～。  
 
 {% include image-gallery.html
-  folder="/2026-06-15-sw8-the-invert"
+  folder="stanlog/2026-06-15-sw8-the-invert"
   layout="half"
   images="IMG_20260605_140530.jpg,IMG_20260605_140554.jpg"
 %}

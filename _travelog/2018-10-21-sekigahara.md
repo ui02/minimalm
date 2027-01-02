@@ -1,5 +1,6 @@
 ---
 title: "関ケ原合戦祭り 2018"
+excerpt: "2018-10-21"
 date: 2018-10-21
 lastmod: 2026-11-19
 categories:
@@ -11,7 +12,7 @@ header:
 ---
 関ケ原合戦祭り、井伊の赤備えとして絵巻参加してきた～！！ の備忘録。
 {% include image-gallery.html
-  folder="/2018-10-21-sekigahara"
+  folder="travelog/2018-10-21-sekigahara"
   layout=""
   images="828837090589556736_0.jpg"
 %}
@@ -24,19 +25,19 @@ header:
 前日リハは確か昼頃から始まったんだよね。隊ごとの練習と、全体練習があって。部活みたいで楽しかった🥺
 
 {% include image-gallery.html
-  folder="/2018-10-21-sekigahara"
+  folder="travelog/2018-10-21-sekigahara"
   layout="half"
   images="828837090589556736_1.jpg,828837090589556736_3.jpg,828837090589556736_4.jpg,828837090589556736_2.jpg"
 %}
 {% include image-gallery.html
-  folder="/2018-10-21-sekigahara"
+  folder="travelog/2018-10-21-sekigahara"
   layout="third"
   images="6-IMG_20181020_111457.jpg,7-IMG_20181020_111439.jpg,8-IMG_20181020_105933.jpg"
   width=""
   caption=""
 %}
 {% include image-gallery.html
-  folder="/2018-10-21-sekigahara"
+  folder="travelog/2018-10-21-sekigahara"
   layout="half"
   images="9-IMG_20181020_105607.jpg,828837090589556736_5.jpg"
   width=""
@@ -48,13 +49,13 @@ header:
 どこかの体育館にみんな集まって着付けをしていただき。（手際よすぎてびびったさすがです）  
 待機時間があったのでみんなで撮影会したり、わちゃちゃしたり。配られたお弁当食べたり。  
 {% include image-gallery.html
-  folder="/2018-10-21-sekigahara"
+  folder="travelog/2018-10-21-sekigahara"
   layout="half"
   images="3-IMG_20181021_093852.jpg,4-IMG_20181021_093819.jpg"
   caption="甲冑が隊ごとに並べられていてかっこよかった"
 %}
 {% include image-gallery.html
-  folder="/2018-10-21-sekigahara"
+  folder="travelog/2018-10-21-sekigahara"
   layout="third"
   images="828837090589556736_6.jpg,828837090589556736_7.jpg,828837090589556736_8.jpg"
   caption="撮ってくださった方ありがとうございました"
@@ -64,13 +65,13 @@ header:
 途中のバス移動は絵面がおもしろかった🤣(外から撮った写真ないだろうか…)  
 
 {% include image-gallery.html
-  folder="/2018-10-21-sekigahara"
+  folder="travelog/2018-10-21-sekigahara"
   layout="masonry"
   images="2-IMG_20181021_112007.jpg,828837090589556736_9.jpg,1-IMG_20181021_134422.jpg"
   caption=""
 %}
 {% include image-gallery.html
-  folder="/2018-10-21-sekigahara"
+  folder="travelog/2018-10-21-sekigahara"
   layout=""
   images="828837090589556736_10.jpg"
   caption="島左近陣地！撮っちゃうよね。"
@@ -80,7 +81,7 @@ header:
 
 ## 戦を終えて
 {% include image-gallery.html
-  folder="/2018-10-21-sekigahara"
+  folder="travelog/2018-10-21-sekigahara"
   layout=""
   images="828837090589556736_11.jpg"
 %}

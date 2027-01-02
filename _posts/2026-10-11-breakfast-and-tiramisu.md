@@ -17,7 +17,7 @@ header:
 水出しアイスコーヒーはまるでワインのようにフルーティーだった。ここまでフルーティーなコーヒーってあるんだ。水出しを注文してこれが出てくるあたり、カウンターに十何種類もの豆を揃えてるだけある。　　
 
 {% include image-gallery.html
-  folder="/2026-10-11-breakfast-and-tiramisu"
+  folder="posts/2026-10-11-breakfast-and-tiramisu"
   layout=""
   images="16-20261011_092335.jpg"
 %}
@@ -27,7 +27,7 @@ header:
 ティラミスも地味にずっとハマっていて。ジョリーパスタのは洋酒が香る本格的な感じで、私はお子様ティラミスが好きなのだと気が付いた・・・。　　
 
 {% include image-gallery.html
-  folder="/2026-10-11-breakfast-and-tiramisu"
+  folder="posts/2026-10-11-breakfast-and-tiramisu"
   layout=""
   width="50%"
   images="17-20261007_165227.jpg"

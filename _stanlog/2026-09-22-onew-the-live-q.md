@@ -1,5 +1,6 @@
 ---
 title: "[ONEW THE LIVE : Q] IN JAPAN"
+excerpt: "2026-09-22: ONEW CONCERT [ONEW THE LIVE : Q] IN JAPAN ＠東京体育館"
 date: 2026-09-22
 lastmod: 2026-11-17
 categories:
@@ -11,7 +12,7 @@ header:
 ---
 
 {% include image-gallery.html
-  folder="/2026-09-22-onew-the-live-q"
+  folder="stanlog/2026-09-22-onew-the-live-q"
   layout=""
   images="1-20260922_193209.jpg"
 %}
@@ -30,13 +31,13 @@ header:
 - 台風の影響で自宅最寄りの沼も川も決壊して公共交通機関じゃどう頑張っても行けなかった＆高速は復活してたので、途中まで車で行って、また八丁堀のミルクティー屋さん寄りながら電車で会場向かった。行けてよかった😭
 
 {% include image-gallery.html
-  folder="/2026-09-22-onew-the-live-q"
+  folder="stanlog/2026-09-22-onew-the-live-q"
   layout=""
   images="2-20260922_163602.jpg"
 %}
 
 {% include image-gallery.html
-  folder="/2026-09-22-onew-the-live-q"
+  folder="stanlog/2026-09-22-onew-the-live-q"
   layout=""
   images="3-20260922_155307.jpg"
 %}

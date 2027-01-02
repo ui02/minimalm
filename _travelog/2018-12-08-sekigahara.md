@@ -1,5 +1,6 @@
 ---
 title: "関ケ原合戦 忘年会＆関ケ原ファイナル 2018"
+excerpt: "2018-12-08"
 date: 2018-12-08
 lastmod: 2026-11-19 
 categories:
@@ -12,7 +13,7 @@ header:
 
 ## 忘年会
 {% include image-gallery.html
-  folder="/2018-12-08-sekigahara"
+  folder="travelog/2018-12-08-sekigahara"
   layout=""
   images="828837954942386176_0.jpg"
   caption="関ヶ原合戦絵巻2018 忘年会のテーブル🥂"
@@ -27,13 +28,13 @@ header:
 抽選会的なのでXmasプレゼントに徳川のスタンプもらえて嬉しかったな😆  
 
 {% include image-gallery.html
-  folder="/2018-12-08-sekigahara"
+  folder="travelog/2018-12-08-sekigahara"
   layout="third"
   images="828837954942386176_2.jpg,828837954942386176_3.jpg,828837954942386176_5.jpg"
   caption=""
 %}
 {% include image-gallery.html
-  folder="/2018-12-08-sekigahara"
+  folder="travelog/2018-12-08-sekigahara"
   layout=""
   images="828837954942386176_4.jpg"
   width="50%"
@@ -42,7 +43,7 @@ header:
 それから、その後。まったりお話できたのもよかった〜☺️  
 
 {% include image-gallery.html
-  folder="/2018-12-08-sekigahara"
+  folder="travelog/2018-12-08-sekigahara"
   layout="half"
   images="828837954942386176_6.jpg,828837954942386176_7.jpg,828837954942386176_9.jpg,828837954942386176_8.jpg"
   caption=""
@@ -56,7 +57,7 @@ header:
 寒かったので一層美味しかった〜😋殿、ごちそうさまでした😊  
 
 {% include image-gallery.html
-  folder="/2018-12-08-sekigahara"
+  folder="travelog/2018-12-08-sekigahara"
   layout="half"
   images="828837954942386176_10.jpg,828837954942386176_11.jpg,828837954942386176_12.jpg,828837954942386176_13.jpg"
   caption=""
@@ -73,13 +74,13 @@ header:
 記念すべき１杯目なんてラッキー！
 
 {% include image-gallery.html
-  folder="/2018-12-08-sekigahara"
+  folder="travelog/2018-12-08-sekigahara"
   layout="third"
   images="828837954942386176_15.jpg,828837954942386176_16.jpg,828837954942386176_14.jpg"
   caption=""
 %}
 {% include image-gallery.html
-  folder="/2018-12-08-sekigahara"
+  folder="travelog/2018-12-08-sekigahara"
   layout=""
   images="828837954942386176_17.jpg"
   width="50%"
@@ -88,7 +89,7 @@ header:
 ## 帰路
 大阪からさんふらわ号に乗船。  
 {% include image-gallery.html
-  folder="/2018-12-08-sekigahara"
+  folder="travelog/2018-12-08-sekigahara"
   layout=""
   images="828837954942386176_18.jpg"
   caption=""
@@ -105,13 +106,13 @@ header:
 初の湯屋えびすで温泉入って、岩盤浴もあるから考えごとたくさんして１日ゆっくりした。  
 
 {% include image-gallery.html
-  folder="/2018-12-08-sekigahara"
+  folder="travelog/2018-12-08-sekigahara"
   layout="half"
   images="828837954942386176_19.jpg,828837954942386176_20.jpg"
   caption=""
 %}
 {% include image-gallery.html
-  folder="/2018-12-08-sekigahara"
+  folder="travelog/2018-12-08-sekigahara"
   layout=""
   images="828837954942386176_21.jpg"
   caption=""

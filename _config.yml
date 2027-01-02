@@ -120,7 +120,9 @@ defaults:
     values:
       layout: single
       author_profile: false
-      share: true
+      share: false
+      sidebar:
+        nav: "stanlog"
   # _travelog
   - scope:
       path: ""
@@ -128,7 +130,9 @@ defaults:
     values:
       layout: single
       author_profile: false
-      share: true
+      share: false
+      sidebar:
+        nav: "travelog"
 
 category_archive:
   type: liquid

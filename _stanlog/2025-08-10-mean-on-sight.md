@@ -1,5 +1,6 @@
 ---
 title: "MEAN:on sight"
+excerpt: "2025-08-10: MINHO PHOTO EXIBITION 「MEAN:on sight」＠メンズパルコ渋谷"
 date: 2025-08-10
 lastmod: 
 categories:
