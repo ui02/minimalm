@@ -2,10 +2,7 @@
 title: "Murmur"
 layout: single
 permalink: /murmur/
-author_profile: true
-classes: wide
-sidebar:
-  nav: "murs"
+author_profile: false
 ---
 
 <div class="murmur-page">

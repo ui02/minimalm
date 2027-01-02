@@ -1,12 +1,9 @@
 ---
-layout: diary-post
 title: "Mr. Freak’s Lab : Sweet Escape"
 date: 2024-07-30
 lastmod: 2026-11-28
-published: true
-excerpt: ""
 categories:
-  - STANLOG
+  - Stanlog
 tags:
   - SHINee
 header:

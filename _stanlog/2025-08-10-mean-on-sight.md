@@ -1,14 +1,11 @@
 ---
 title: "MEAN:on sight"
 date: 2025-08-10
-published: true
-excerpt: ""
+lastmod: 
 categories:
-  - Blog
+  - Stanlog
 tags:
   - SHINee
-sidebar:
-  nav: "posts"
 header:
   teaser: /assets/images/posts/2025/2025-08-10-mean-on-sight/thumb.jpg
 gallery1:

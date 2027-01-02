@@ -1,6 +1,10 @@
 main:
   - title: "Diary"
     url: /diary/ 
+  - title: "Stanlog"
+    url: /stanlog/
+  - title: "Travelog"
+    url: /travelog/
   - title: "Murmur"
     url: /murmur/
   - title: "About"
@@ -27,18 +31,27 @@ diary:
         url: /archive/2024
       - title: "2023"
         url: /archive/2023
+
+stanlog:
+  - title: Archives
+    children:
+      - title: "2026"
+        url: /stanlog/2026
+      - title: "2025"
+        url: /stanlog/2025
+      - title: "2024"
+        url: /stanlog/2024
   - title: Tags
     children:
-      - title: "Daily life"
-        url: /tags/daily-life
       - title: "SHINee"
-        url: /tags/shinee
+        url: /stanlog/shinee
+      - title: "TXT"
+        url: /stanlog/txt
       - title: "Travelog"
-        url: /tags/travelog
-
+        url: /stanlog/travelog
 
 murs:
-  - title: Murmurs
+  - title: ■ Murmurs
     url: /murmur/
     children:
 #      - title: "2026"

@@ -1,14 +1,11 @@
 ---
 title: "Love Blossom"
 date: 2025-05-04
-published: true
-excerpt: ""
+lastmod: 
 categories:
-  - Blog
+  - Stanlog
 tags:
   - SHINee
-sidebar:
-  nav: "posts"
 header:
   teaser: /assets/images/posts/2025/2025-05-04-love-blossom/thumb.jpg
 gallery1:

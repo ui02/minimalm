@@ -26,6 +26,7 @@ search: true
 # Build settings
 markdown: kramdown
 remote_theme: mmistakes/minimal-mistakes
+
 # Outputting
 permalink: /:categories/:title/
 paginate: 5 # amount of posts to show
@@ -112,10 +113,35 @@ defaults:
     values:
       sidebar:
         nav: "murs"
-        
+  # _stanlog
+  - scope:
+      path: ""
+      type: stanlog
+    values:
+      layout: single
+      author_profile: false
+      share: true
+  # _travelog
+  - scope:
+      path: ""
+      type: travelog
+    values:
+      layout: single
+      author_profile: false
+      share: true
+
 category_archive:
   type: liquid
   path: /categories/
 tag_archive:
   type: liquid
   path: /tags/
+
+collections:
+  stanlog:
+    output: true
+    permalink: /:collection/:path/
+
+  travelog:
+    output: true
+    permalink: /:collection/:path/

@@ -1,11 +1,9 @@
 ---
-layout: diary-post
 title: "関ケ原合戦祭り 2018"
 date: 2018-10-21
 lastmod: 2026-11-19
-published: true
 categories:
-  - TRAVELOG
+  - Travelog
 tags:
   - event
 header:
