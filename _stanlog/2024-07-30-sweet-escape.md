@@ -1,6 +1,6 @@
 ---
 title: "Mr. Freak’s Lab : Sweet Escape"
-date: 2024-07-30
+excerpt: "2024-07-30"
 lastmod: 2026-11-28
 categories:
   - Stanlog
@@ -11,7 +11,7 @@ header:
 ---
 
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout=""
   width=""
   images="830247294443143168_0.jpg"
@@ -24,7 +24,7 @@ KEYの体験型展示会「Mr. Freak’s Lab : Sweet Escape」＠原宿ADOROに�
 こういう展示会好きなのでまたやってほしいな。  
 
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout="masonry"
   images="830247294443143168_3.jpg,830247294443143168_2.jpg,830247294443143168_1.jpg"
   caption="会場向かう途中で結構ぶらぶらしていたので入場前に近場のおしゃれカフェでお茶休憩。 "
@@ -38,12 +38,12 @@ https://youtu.be/2pm32-ZonSA
 おびえるボクシリちゃん、かわいそかわいい。  
 
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout="masonry"
   images="830247294443143168_6.jpg,830247294443143168_5.jpg,830247294443143168_7.jpg"
 %}
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout="masonry"
   images="830247294443143168_8.jpg,830247294443143168_9.jpg,830247294443143168_10.jpg"
 %}
@@ -54,12 +54,12 @@ https://youtu.be/dUd_9R_qJSg
 
 ここのフロアはミニゲームがあったり、KEYくんと一緒に写真撮れる機械があった！  
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout="half"
   images="830248199082131456_0.jpg,830248199082131456_6.jpg,830248199082131456_2.jpg,830248199082131456_4.jpg,830248199082131456_3.jpg,830248199082131456_5.jpg"
 %}
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout=""
   images="830248199082131456_7.jpg"
   width=""
@@ -71,12 +71,12 @@ https://youtu.be/v4tqVGD41XU
 
 このフロアの写真、もう少しあったはずなので見つけたら追記する！  
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout=""
   images="830249925777489920_0.jpg"
 %}
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout="half"
   images="830249925777489920_2.jpg,830249925777489920_3.jpg,830249925777489920_4.jpg,830249925777489920_5.jpg"
 %}
@@ -84,7 +84,7 @@ https://youtu.be/v4tqVGD41XU
 ## Good&Great  
 
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout=""
   width="50%"
   images="830250645796896768_0.jpg"
@@ -97,28 +97,28 @@ https://youtu.be/v4tqVGD41XU
 https://youtu.be/ZYHBKvNUmk0
  
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout=""
   images="830250645796896768_2.jpg"
 %}
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout="half"
   images="830250645796896768_3.jpg,830250645796896768_4.jpg"
   caption="このフロアのミッションが「マネージャーと一緒に写真を撮る」なので、こちらの方とツーショ撮ってそれをスタッフに見せるという・・笑 "
 %}
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout=""
   images="830250645796896768_5.jpg"
 %}
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout="half"
   images="830250645796896768_6.jpg,830250645796896768_7.jpg"
 %}
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout=""
   images="830250645796896768_8.jpg"
 %}
@@ -128,12 +128,12 @@ https://youtu.be/ZYHBKvNUmk0
 展示会用でしか買えないグッズたくさん。フード類もあったり。  
 
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout="third"
   images="830250908357181440_2.jpg,830250908357181440_3.jpg,830250908357181440_4.jpg"
 %}
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout="half"
   images="830250908357181440_1.jpg,830250908357181440_5.jpg"
   caption="月間優秀賞総なめのエリート社員"
@@ -143,13 +143,13 @@ https://youtu.be/ZYHBKvNUmk0
 それ以外のポスカやステッカーは展示会の参加でもらったものたち。
 
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout=""
   images="830250908357181440_0.jpg"
 %}
 
 {% include image-gallery.html
-  folder="/2024-07-30-sweet-escape"
+  folder="stanlog/2024-07-30-sweet-escape"
   layout=""
   images="830250908357181440_6.jpg"
 %}
