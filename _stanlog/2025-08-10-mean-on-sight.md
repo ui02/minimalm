@@ -7,27 +7,27 @@ categories:
 tags:
   - SHINee
 header:
-  teaser: /assets/images/posts/2025/2025-08-10-mean-on-sight/thumb.jpg
+  teaser: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/thumb.jpg
 gallery1:
-  - url: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_115418.jpg
-    image_path: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_115418.jpg
-  - url: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_115251.jpg
-    image_path: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_115251.jpg
+  - url: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_115418.jpg
+    image_path: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_115418.jpg
+  - url: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_115251.jpg
+    image_path: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_115251.jpg
 gallery2:
-  - url: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_142550.jpg
-    image_path: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_142550.jpg
-  - url: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_140530.jpg
-    image_path: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_140530.jpg
+  - url: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_142550.jpg
+    image_path: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_142550.jpg
+  - url: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_140530.jpg
+    image_path: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_140530.jpg
 gallery3:
-  - url: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_141103.jpg
-    image_path: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_141103.jpg
-  - url: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_142717.jpg
-    image_path: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_142717.jpg
+  - url: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_141103.jpg
+    image_path: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_141103.jpg
+  - url: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_142717.jpg
+    image_path: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_142717.jpg
 gallery4:
-  - url: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_142608.jpg
-    image_path: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_142608.jpg
-  - url: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_142904.jpg
-    image_path: /assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_142904.jpg
+  - url: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_142608.jpg
+    image_path: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_142608.jpg
+  - url: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_142904.jpg
+    image_path: /assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_142904.jpg
 ---
 ## MINHO PHOTO EXIBITION 「MEAN:on sight」 ＠メンズパルコ渋谷
 
@@ -53,4 +53,4 @@ gallery4:
 私もまたカメラやろうかなぁとか思ったりして。  
 
 {% include gallery id="gallery4" %}
-{% include figure popup=true image_path="/assets/images/posts/2025/2025-08-10-mean-on-sight/IMG_20250810_142536.jpg" %}
+{% include figure popup=true image_path="/assets/images/stanlog/2025/2025-08-10-mean-on-sight/IMG_20250810_142536.jpg" %}

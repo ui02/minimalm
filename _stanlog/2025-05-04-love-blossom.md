@@ -7,23 +7,23 @@ categories:
 tags:
   - SHINee
 header:
-  teaser: /assets/images/posts/2025/2025-05-04-love-blossom/thumb.jpg
+  teaser: /assets/images/stanlog/2025/2025-05-04-love-blossom/thumb.jpg
 gallery1:
-  - url: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_123838.jpg
-    image_path: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_123838.jpg
-  - url: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_130018.jpg
-    image_path: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_130018.jpg
-  - url: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_131951.jpg
-    image_path: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_131951.jpg
+  - url: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_123838.jpg
+    image_path: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_123838.jpg
+  - url: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_130018.jpg
+    image_path: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_130018.jpg
+  - url: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_131951.jpg
+    image_path: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_131951.jpg
 gallery2:
-  - url: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_141907.jpg
-    image_path: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_141907.jpg
-  - url: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_142408.jpg
-    image_path: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_142408.jpg
-  - url: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_142428.jpg
-    image_path: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_142428.jpg
-  - url: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_142433.jpg
-    image_path: /assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_142433.jpg
+  - url: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_141907.jpg
+    image_path: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_141907.jpg
+  - url: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_142408.jpg
+    image_path: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_142408.jpg
+  - url: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_142428.jpg
+    image_path: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_142428.jpg
+  - url: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_142433.jpg
+    image_path: /assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_142433.jpg
 ---
 ## TAEMIN POP-UP STORE「Love Blossom」with GGUNG DAENG ＠TOWER RECORDS 渋谷
 
@@ -37,11 +37,11 @@ GW、テミンの愛猫クン＆デンのポップアップがあったので行
 ポップアップは14:00入場の回でチケットをとっていて、13:30には列ができ始める感じだった。  
 １回で入場する人数もちょうどいい感じで、映り込みなく写真撮れてよかった～  
 
-{% include figure popup=true image_path="/assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_141654.jpg" %}
+{% include figure popup=true image_path="/assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_141654.jpg" %}
 {% include gallery id="gallery2" layout="half" %}
 
 セーブしつつ、いろいろ買ったあと… 久々に新大久保に行ってミナリサムギョプサルを食べた。  
 ミナリはセリのことなんだけど、流行ってるみたいでいろんなところで見る。  
 しっかり香りがあって、お肉との相性抜群だった！  
 
-{% include figure popup=true image_path="/assets/images/posts/2025/2025-05-04-love-blossom/IMG_20250504_161830.jpg" %}
+{% include figure popup=true image_path="/assets/images/stanlog/2025/2025-05-04-love-blossom/IMG_20250504_161830.jpg" %}

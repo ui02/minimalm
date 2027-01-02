@@ -47,8 +47,16 @@ stanlog:
         url: /stanlog/shinee
       - title: "TXT"
         url: /stanlog/txt
-      - title: "Travelog"
-        url: /stanlog/travelog
+
+travelog:
+  - title: Archives
+    children:
+      - title: "2026"
+        url: /travelog/2026
+      - title: "2025"
+        url: /travelog/2025
+      - title: "2024"
+        url: /travelog/2024
 
 murs:
   - title: ■ Murmurs
